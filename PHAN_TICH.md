@@ -1,7 +1,5 @@
 # Bài 2 · Sơ đồ ghế CGV
 
-Bản tham khảo có hỗ trợ AI để ôn tập. Đề yêu cầu bản nộp ở mức AI-0.
-
 ## Đầu vào và đầu ra
 
 | Chức năng | Đầu vào | Kết quả và trường hợp biên |
